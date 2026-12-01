@@ -78,9 +78,7 @@ Traficom: [Kybermittari spreadsheet](https://terokarvinen.com/kybermittari/files
   - check [Tero's short Kybermittari page](https://terokarvinen.com/kybermittari/) if you need extra material.
 
 ## a) Make-belief analysis
-Write a short story for choosing a couple of subpoints in Kybermittari.
-Have imaginary persons with roles, write a story by having them speak, decide and comment on maturity.
-Make sure they have different expertice, e.g. also outside cybersecurity. You can choose a couple of subpoints (2d, 2e...) on any domain (critical, asset...). Add a screenshot of what they ended up with.
+247 is a fintech startup with a payments app, a cloud platform and weekly releases. The company is running a Cybersecurity maturity workshop using Kybermittari self-assessment tool v2.1. The workshop follows the Kybermittari user guide. Chosen domain for the workshop: THIRD-PARTIES, objective 1 Identify and Prioritize Third Parties, and objective 2: Manage Third-Party Risk. 
 
 ### 247 Cybermeter Workshop: THIRD-PARTIES
  
@@ -108,7 +106,7 @@ Make sure they have different expertice, e.g. also outside cybersecurity. You ca
 
 ---
 
-##### Objective 1: Identify and Prioritize Third Parties. Practice 1d: Third parties are prioritized according to established criteria
+#### Objective 1: Identify and Prioritize Third Parties. Practice 1d: Third parties are prioritized according to established criteria
 
 **External facilitator:** How does 247 determine which suppliers require the most attention?
 
@@ -166,8 +164,6 @@ Make sure they have different expertice, e.g. also outside cybersecurity. You ca
 
 **Procurement and compliance manager:** No.
 
-**Head of People:** The answer should therefore be 1, even though we already know what improvement we want to make.
-
 **Decision: 1 - Not implemented.**
 
 **Comment:** No recurring third-party attestation or assurance cycle is operating. Planned questionnaires and future annual reviews do not count as implementation.
@@ -175,7 +171,32 @@ Make sure they have different expertice, e.g. also outside cybersecurity. You ca
 
 
 ## b) Sucks or succeeds
-How could Kybermittari process be really useless? How could it be really useful?
+When the goal is to complete the spreadsheet, it's not so useful. Useful when it is used as a tool for finding weaknesses, creating shared understanding, and deciding what the organisation should improve next.
 
 ## c) Competition
-What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? Feel free to find your own sources.(1-2 examples are enough)
+
+| | Kybermittari | CIS Controls |
+|---|---|---|
+| **Main idea** | Assess cybersecurity maturity | Implement practical security defenses |
+| **Best question** | How mature are we? | What should we actually implement? |
+| **Strength** | Structured maturity assessment | Concrete and prioritized |
+| **Weakness** | Can become a box-ticking exercise | Less focused on organizational maturity |
+
+[CIS Controls v8.1](https://www.cisecurity.org/controls/v8) takes a more practical approach. It consists of prioritized cybersecurity safeguards aimed at defending against common attacks.
+
+153 Safeguards are organized into 3 Implementation Groups and CIS recommends that every organization begin with IG1:
+
+- IG1: basic/essential cyber hygiene
+- IG2: additional safeguards for organizations with greater complexity and risk
+- IG3: the complete set for organizations requiring more advanced protection
+
+### Benefits compared with Kybermittari
+
+- Concrete and action-oriented. Instead of primarily asking how mature the organization is, CIS provides specific safeguards to implement.
+- Prioritization is built in. A smaller or less mature organization can start with IG1 rather than attempting everything simultaneously.
+- The controls can also be mapped against frameworks including NIST CSF 2.0 and ISO/IEC 27001:2022.
+
+### Downsides
+
+Primarily a set of security controls, rather than the type of organizational maturity assessment that Kybermittari provides.
+Consequently, it may be better at answering "What security measures should we implement?" than "How mature is our overall cybersecurity management?"
