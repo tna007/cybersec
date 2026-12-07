@@ -24,8 +24,8 @@ Security assessment of a small full-stack app that can be used to practice the f
 - Implement automated security checks.
 - Produce a professional assessment explaining findings, risks, and recommendations.
 ## Dream guests/events
-- A pentester who tests financial web apps, doing a live demo.
-- A visit to a SOC (security operations center), such as a Finnish bank's or a managed security provider's.
+- A visit to a SOC (security operations center).
+- A pentester who tests web apps (ideally financial/insurance ones), doing a live demo.
 - A quiz game evening with local security community people.
 ## Personal rationale
 As an experience web dev, my goal is to expand that expertise into securing applications, rather than abandon my software engineering background. That is why my dream cybersec course would be to have a personal cybersecurity mentor, realistic security challenges in the domain I already have broad understanding such as financial and insurance sector and finally is to support career transition with proven evidence i.e portfolio.
